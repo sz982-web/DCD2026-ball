@@ -1,28 +1,66 @@
-# Unity 6 遊戲教學與 AI 協作範本
+# Unity 6 與 GitHub 版本管理期中作業
 
-適用 Editor：**Unity 6000.3.17f1**。文件使用繁體中文，輸入統一使用 **Input System Package (New)**。
+## 一、專案基本資料
 
-這是資料夾與協作文件骨架，尚不是能直接執行的完整 Unity 專案，未包含遊戲程式、場景與 Unity 產生的設定。請先依 [初始化指南](docs/02_初始化與InputSystem.md) 建立真正的專案，再合併本骨架。
+- 專案名稱：DCD2026-ball
+- Unity 版本：6000.3.17f1
+- 開發環境：Windows 11
+- 程式編輯器：JetBrains Rider
+- 版本管理工具：Git、GitHub
+- GitHub Repository：https://github.com/sz982-web/DCD2026-ball
 
-## 閱讀順序
+## 二、作業目的
 
-1. [資料夾與文件說明](docs/01_資料夾與文件說明.md)
-2. [初始化與 Input System](docs/02_初始化與InputSystem.md)
-3. [AI 協作流程](docs/03_AI協作流程.md)
-4. [教學路線與發布檢查](docs/04_教學與發布檢查.md)
+本次期中作業主要是學習建立 Unity 專案，以及使用 Git 和 GitHub 進行版本管理，了解如何將本機專案上傳到雲端保存。
 
-AI 開始工作前須讀取根目錄 `AGENTS.md`；不會自動讀取的工具，請使用 `docs/05_AI啟動提示詞.md`。
+## 三、操作過程
 
-建議 Repo 名稱：`Unity6-AI-Teaching-Template`。建立 GitHub 公開 Repository 後，在 Settings 勾選 Template repository，讓同學以 Use this template 建立各自專案。正式開放前，先完成 Unity 初始化與 Editor 驗證。
+### 1. 建立 Unity 專案
 
-## 授權
+首先開啟 Unity Hub，使用 Unity 6000.3.17f1 建立專案，並透過 Unity Editor 開啟，確認專案能正常載入。
 
-尚未選定授權。建議自有程式與文件採 MIT；公開前由維護者加入正式 LICENSE。第三方素材須各自確認可否再散布，不能直接套用專案授權。
+### 2. 整理專案資料夾
 
-5. [Agent 相容性與解壓縮指南](docs/06_Agent相容性與解壓縮指南.md)
+將 Unity 專案與課程提供的資料夾架構整合，確認 Assets、Packages、ProjectSettings 等重要資料夾存在。
 
-已提供 Codex、Kiro、Antigravity 與 Claude Code 入口，以及 .gitignore。請完整解壓縮，包含以點開頭的檔案與資料夾。
+### 3. 設定 .gitignore
 
-## 課程資產架構 v0.2
+使用 .gitignore 排除 Unity 自動產生、不需要上傳的檔案，例如 Library、Temp、Obj 和 Logs，避免將暫存資料加入版本管理。
 
-3D 資產以 `Assets/_Project/Art/Models/<模型名稱>/` 為單位，FBX、專屬貼圖／材質直接同層存放；可共用的 Material 放在 `Art/Materials/`。2D Sprite 與逐格動畫依角色放在 `Art/Sprites/<角色名稱>/`。詳見 `docs/01_資料夾與文件說明.md`。本 ZIP 不包含實際 Cat 模型或 Roll a Ball 程式碼。
+### 4. 使用 Git 進行版本管理
+
+透過 JetBrains Rider 的 Git 功能檢查檔案變更，選取需要提交的檔案，輸入 Commit Message 並完成 Commit。
+
+### 5. 上傳 GitHub
+
+使用 Push 功能將本機提交的內容上傳到 GitHub，接著在 GitHub 網頁重新整理，確認最新的提交紀錄與檔案已成功同步。
+
+## 四、Git 重要觀念
+
+### Commit
+
+Commit 是將目前的檔案修改記錄在本機 Git 版本歷史中，方便之後追蹤修改內容。
+
+### Push
+
+Push 是將本機已經 Commit 的紀錄上傳到遠端 GitHub Repository。
+
+### Pull
+
+Pull 是從遠端 Repository 取得最新的變更，並整合到本機分支，讓本機專案與遠端進度保持同步。
+
+## 五、學習心得
+
+這次作業讓我第一次比較完整地操作 Unity 專案與 GitHub 版本管理。
+
+一開始對 GitHub 網頁和 Rider 裡的 Git 功能不太熟悉，也不清楚 Commit 和 Push 的差別。在實際操作後，我了解 Commit 是先在本機保存修改紀錄，而 Push 才是將修改上傳到 GitHub。
+
+我也學到 Unity 專案不是所有資料夾都需要上傳，必須透過 .gitignore 排除暫存檔案。
+
+透過這次練習，我對 Unity 專案管理和 GitHub 的基本操作有了更清楚的認識，未來製作其他 Unity 專案時，也能使用版本管理保存開發紀錄。
+
+## 六、作業成果
+
+已完成 Unity 專案建立、GitHub Repository 建立、Git Commit 與 Push，並能在 GitHub 網頁查看專案檔案與提交紀錄。
+
+專案網址：https://github.com/sz982-web/DCD2026-ball
