@@ -16,6 +16,10 @@ public class PlayerController : MonoBehaviour
     public TextMeshProUGUI winText;
     public int targetScore = 3;
 
+    public AudioClip 收集音效;
+    public AudioClip 贏的音效;
+    public AudioSource audioSource;
+    
     void Awake()
     {
         rb = GetComponent<Rigidbody>();
@@ -58,6 +62,7 @@ public class PlayerController : MonoBehaviour
         if (other.CompareTag("PickUp"))
         {
             score++;
+            audioSource.PlayOneShot(收集音效);
             
             UpdateScoreUI();
             CheckWinCondition();
@@ -77,6 +82,7 @@ public class PlayerController : MonoBehaviour
     {
         if (score >= targetScore)
         {
+            audioSource.PlayOneShot(贏的音效);
             winText.gameObject.SetActive(true);
         }
     }
