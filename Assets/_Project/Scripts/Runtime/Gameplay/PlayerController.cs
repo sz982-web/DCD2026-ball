@@ -62,7 +62,9 @@ public class PlayerController : MonoBehaviour
         if (other.CompareTag("PickUp"))
         {
             score++;
-            audioSource.PlayOneShot(收集音效);
+            
+            GameDB.Audio.Play(收集音效);
+            //audioSource.PlayOneShot(收集音效);
             
             UpdateScoreUI();
             CheckWinCondition();
@@ -82,7 +84,8 @@ public class PlayerController : MonoBehaviour
     {
         if (score >= targetScore)
         {
-            audioSource.PlayOneShot(贏的音效);
+            GameDB.Audio.Play(贏的音效);
+            //audioSource.PlayOneShot(贏的音效);
             winText.gameObject.SetActive(true);
         }
     }

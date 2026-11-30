@@ -733,8 +733,8 @@ GameObject:
   - component: {fileID: 930687891}
   - component: {fileID: 930687890}
   - component: {fileID: 930687894}
-  - component: {fileID: 930687895}
   - component: {fileID: 930687896}
+  - component: {fileID: 930687895}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player

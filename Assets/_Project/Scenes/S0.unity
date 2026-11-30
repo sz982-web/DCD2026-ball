@@ -353,6 +353,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 36e1a3d3ab74e1442804024354bbe4df, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioMgr
+  AudioSource: {fileID: 226996415}
 --- !u!1 &276174132
 GameObject:
   m_ObjectHideFlags: 0
