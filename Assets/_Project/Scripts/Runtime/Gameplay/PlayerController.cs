@@ -18,7 +18,9 @@ public class PlayerController : MonoBehaviour
 
     public AudioClip 收集音效;
     public AudioClip 贏的音效;
-    public AudioSource audioSource;
+    
+    //私有變數
+    private bool isGameWin = false;
     
     void Awake()
     {
@@ -61,31 +63,38 @@ public class PlayerController : MonoBehaviour
     {
         if (other.CompareTag("PickUp"))
         {
-            score++;
+            //游戲更新
+            UpdateScoreUI(); //更新畫面
+            CheckWinCondition(); //更新結束調整
             
-            GameDB.Audio.Play(收集音效);
-            //audioSource.PlayOneShot(收集音效);
+            other.gameObject.SetActive(false); //調整物件
             
-            UpdateScoreUI();
-            CheckWinCondition();
-
-            Debug.Log("Score: " + score);
-
-            other.gameObject.SetActive(false);
         }
     }
 
     private void UpdateScoreUI()
     {
-        scoreText.text = "Score: " + score;
+        if (isGameWin == false)  // 尚未 Win（false）
+        {
+            score++;
+
+            GameDB.Audio.Play(收集音效);
+            scoreText.text = "Score: " + score;
+        }
+        
     }
     
     private void CheckWinCondition()
     {
+        //如果已經Win，就跳過
+        if (isGameWin)
+        {
+            return;  //跳過，下面不執行
+        }
         if (score >= targetScore)
         {
+            isGameWin = true;
             GameDB.Audio.Play(贏的音效);
-            //audioSource.PlayOneShot(贏的音效);
             winText.gameObject.SetActive(true);
         }
     }
