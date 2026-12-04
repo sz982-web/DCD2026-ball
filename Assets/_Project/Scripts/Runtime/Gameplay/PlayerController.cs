@@ -13,7 +13,8 @@ public class PlayerController : MonoBehaviour
     private int score = 0;
     public TextMeshProUGUI scoreText;
 
-    public TextMeshProUGUI winText;
+    //public TextMeshProUGUI winText;
+    public GameObject winPanel;
     public int targetScore = 3;
 
     public AudioClip 收集音效;
@@ -32,7 +33,7 @@ public class PlayerController : MonoBehaviour
     private void Start()
     {
         UpdateScoreUI();
-        winText.gameObject.SetActive(false);
+        //winText.gameObject.SetActive(false);
         
     }
 
@@ -97,7 +98,7 @@ public class PlayerController : MonoBehaviour
         {
             isGameWin = true;
             GameDB.Audio.Play(贏的音效);
-            winText.gameObject.SetActive(true);
+            winPanel.gameObject.SetActive(true);
         }
     }
 }
