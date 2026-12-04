@@ -53,10 +53,12 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
-        Vector3 movement =
-            new Vector3(moveInput.x, 0f, moveInput.y);
+        if (isGameWin==false)
+        {
+            Vector3 movement = new Vector3(moveInput.x, 0f, moveInput.y);
 
-        rb.AddForce(movement * speed); 
+            rb.AddForce(movement * speed);
+        }
     }
     
     private void OnTriggerEnter(Collider other)
