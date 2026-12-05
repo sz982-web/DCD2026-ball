@@ -1133,9 +1133,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   speed: 10
-  scoreText: {fileID: 2018224878}
-  winPanel: {fileID: 962277667}
-  targetScore: 4
   "\u6536\u96C6\u97F3\u6548": {fileID: 8300000, guid: 00a4062a0451d46488a080b48b911706, type: 3}
   "\u8D0F\u7684\u97F3\u6548": {fileID: 8300000, guid: 0be42f553abc8c94d917c162023131f6, type: 3}
 --- !u!82 &930687896
@@ -1422,7 +1419,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &962277668
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1458,7 +1455,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.047058824}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2850,6 +2847,8 @@ MonoBehaviour:
   btnMain: {fileID: 1129324495}
   btnRestart: {fileID: 2141004061}
   btnBackToMenu: {fileID: 526592714}
+  scoreText: {fileID: 2018224878}
+  winPanel: {fileID: 962277667}
 --- !u!1 &2018224876
 GameObject:
   m_ObjectHideFlags: 0
